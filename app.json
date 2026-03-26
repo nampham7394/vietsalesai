@@ -3,6 +3,9 @@
     "name": "viet-sales-ai",
     "slug": "viet-sales-ai",
     "version": "1.0.0",
+    "plugins": [
+      "expo-dev-client"
+    ],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -12,7 +15,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nampham73.vietsalesai",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -25,6 +32,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3701a9e3-120f-48d8-b31d-48b2af52018d"
+      }
+    },
+    "owner": "nampham73"
   }
 }
